@@ -371,7 +371,7 @@ const Services = () => {
   const [openIndex, setOpenIndex] = useState<number>(0);
 
   return (
-    <section id="services" className="py-16 md:py-24" style={{ backgroundColor: "hsl(102 18% 93%)" }}>
+    <section id="services" className="scroll-mt-28 py-16 md:py-24" style={{ backgroundColor: "hsl(102 18% 93%)" }}>
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-16 lg:gap-24">
 

@@ -30,7 +30,7 @@ const Process = () => {
   const [openIndex, setOpenIndex] = useState<number>(0);
 
   return (
-    <section id="process" className="py-20 md:py-32 relative overflow-hidden" style={{ backgroundColor: "hsl(102 18% 93%)" }}>
+    <section id="process" className="scroll-mt-28 py-20 md:py-32 relative overflow-hidden" style={{ backgroundColor: "hsl(102 18% 93%)" }}>
       {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-20 left-10 w-72 h-72 bg-sage/5 rounded-full blur-3xl" />
